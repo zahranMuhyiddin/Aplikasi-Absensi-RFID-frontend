@@ -1,0 +1,6 @@
+{
+  "name": "IoT School Attendance Management System",
+  "description": "RFID-Based Smart School Attendance Management System using ESP32, React, Express, Prisma, MySQL, and Socket.IO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
